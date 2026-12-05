@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumière Beauty Salon (concept demo)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--p:#7a2150;--r:#c2476a;--bg:#fff7f1;--ink:#3b1d26;--line:#ecd3db}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 "DM Sans",sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2{font-family:Fraunces,serif;line-height:1.05;margin:0}
+.wrap{max-width:980px;margin:auto;padding:0 22px}
+.bar{background:#101828;color:#fff;font-size:14px;padding:10px 0;text-align:center}.bar a{color:#ffb703}
+.hero{background:linear-gradient(150deg,var(--r),var(--p));color:#fff;padding:90px 0}
+.hero h1{font-size:clamp(40px,7vw,78px);font-weight:800;max-width:11em}
+.hero p{font-size:20px;max-width:28em;margin:20px 0 28px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:var(--p);font-weight:700;padding:15px 26px;border-radius:99px;text-decoration:none;border:0;font:700 16px "DM Sans";cursor:pointer}
+.btn.d{background:var(--p);color:#fff}
+section{padding:70px 0}h2{font-size:clamp(30px,4.5vw,46px);margin-bottom:26px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.menu div{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.menu small{display:block;color:#7b5a64;font-size:14px}.menu b{color:var(--p);white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gal i{aspect-ratio:1;border-radius:18px;display:block}
+.gal i:nth-child(1){background:linear-gradient(135deg,#f4b6c6,#c2476a)}.gal i:nth-child(2){background:linear-gradient(135deg,#ffd9a8,#e0894a)}.gal i:nth-child(3){background:linear-gradient(135deg,#d8b4f0,#7a2150)}
+.gal i:nth-child(4){background:linear-gradient(135deg,#a8e0d0,#2f8f7b)}.gal i:nth-child(5){background:linear-gradient(135deg,#ffc2a8,#c2476a)}.gal i:nth-child(6){background:linear-gradient(135deg,#f6dcc2,#9b5a3a)}
+.book{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:14px;max-width:520px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select{font:inherit;padding:13px;border:1px solid var(--line);border-radius:12px;width:100%}
+footer{padding:30px 0;color:#7b5a64;font-size:14px;text-align:center}
+@media(max-width:700px){.menu{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<div class="bar">Concept demo by <a href="../index.html">Kotoju Digital Studio</a>. Want a site like this for your business?</div>
+<header class="hero"><div class="wrap"><h1>Look the way you feel on your best day.</h1>
+<p>Hair, skin and bridal care in Hyderabad. See our prices, pick a time, and book in one message.</p>
+<a class="btn" href="#book">Book a visit</a></div></header>
+<section><div class="wrap"><h2>Services and prices</h2><div class="menu">
+<div><span>Haircut and styling<small>Wash, cut and blow-dry</small></span><b>₹399</b></div>
+<div><span>Signature facial<small>Deep cleanse and glow mask</small></span><b>₹899</b></div>
+<div><span>Hair spa<small>Repair and shine treatment</small></span><b>₹1,199</b></div>
+<div><span>Manicure and pedicure<small>Shape, care and polish</small></span><b>₹799</b></div>
+<div><span>Hair colour<small>Global colour, any shade</small></span><b>₹2,499</b></div>
+<div><span>Bridal makeup<small>Trial included</small></span><b>₹7,500</b></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Our work</h2><div class="gal"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></section>
+<section id="book"><div class="wrap"><h2>Book your slot</h2>
+<form class="book" id="f"><label>Your name<input name="n" required></label>
+<label>Service<select name="s"><option>Haircut and styling</option><option>Signature facial</option><option>Hair spa</option><option>Manicure and pedicure</option><option>Hair colour</option><option>Bridal makeup</option></select></label>
+<label>Preferred date<input type="date" name="d"></label>
+<button class="btn d" type="submit">Send on WhatsApp</button></form></div></section>
+<footer>Concept design. Salon name, prices and photos are samples. Open daily, 10 AM to 8 PM (sample).</footer>
+<script>document.getElementById('f').onsubmit=function(e){e.preventDefault();var d=new FormData(e.target);
+open('https://wa.me/918639014584?text='+encodeURIComponent('Hi, I am '+d.get('n')+'. I want to book: '+d.get('s')+' on '+(d.get('d')||'a date to be confirmed')+'.'),'_blank')}</script>
+</body></html>

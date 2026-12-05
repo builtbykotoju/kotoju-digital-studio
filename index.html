@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kotoju Digital Studio | Websites for Hyderabad businesses</title>
+<meta name="theme-color" content="#0e7c7b">
+<meta property="og:title" content="Kotoju Digital Studio">
+<meta property="og:description" content="Fast, mobile-friendly websites with a WhatsApp button for local businesses in Hyderabad.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Fast, mobile-friendly websites with a WhatsApp button for salons, clinics, coaching centres and shops in Hyderabad.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f6f7f9;--surface:#ffffff;--ink:#101828;--muted:#4b5565;--line:#dfe3ea;--accent:#0e7c7b;--accent-ink:#ffffff;--sun:#ffb703;--shadow:0 1px 2px rgba(16,24,40,.06),0 12px 32px -12px rgba(16,24,40,.18);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1420;--surface:#161e2e;--ink:#eef1f6;--muted:#a3adbd;--line:#273146;--accent:#3cc6c3;--accent-ink:#06201f;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -12px rgba(0,0,0,.6)}}
+:root[data-theme="dark"]{--bg:#0e1420;--surface:#161e2e;--ink:#eef1f6;--muted:#a3adbd;--line:#273146;--accent:#3cc6c3;--accent-ink:#06201f;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -12px rgba(0,0,0,.6)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px;gap:16px}
+.brand{font:800 20px "Bricolage Grotesque",sans-serif;text-decoration:none;letter-spacing:-.02em}
+.brand span{color:var(--accent)}
+nav{display:flex;gap:22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);cursor:pointer;font-size:16px;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{transform:translateY(-1px)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:56px 0 88px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:800}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:30em;margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:15px}
+.proof b{color:var(--ink)}
+.stage{position:relative;display:grid;place-items:center;min-height:460px}
+.stage::before{content:"";position:absolute;inset:6% 4%;background:var(--sun);border-radius:42% 58% 55% 45%/48% 42% 58% 52%;opacity:.9}
+.phone{position:relative;width:236px;height:468px;background:#101828;border-radius:36px;padding:10px;box-shadow:var(--shadow);transform:rotate(3deg);animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(28px) rotate(0)}to{opacity:1;transform:translateY(0) rotate(3deg)}}
+.screen{height:100%;border-radius:27px;overflow:hidden;background:#fff7f1;color:#3b1d26;display:flex;flex-direction:column;font-size:12px}
+.screen .top{background:linear-gradient(160deg,#c2476a,#7a2150);color:#fff;padding:30px 16px 22px}
+.screen .top b{font:800 22px/1.1 "Bricolage Grotesque",sans-serif;display:block;margin-bottom:6px}
+.screen .pill{display:inline-block;margin-top:12px;background:#fff;color:#7a2150;padding:7px 14px;border-radius:99px;font-weight:700}
+.screen ul{list-style:none;margin:0;padding:14px 16px;display:grid;gap:9px}
+.screen li{display:flex;justify-content:space-between;border-bottom:1px dashed #e8c9d3;padding-bottom:8px}
+.screen .wa{margin:auto 14px 14px;background:#25d366;color:#053b1a;text-align:center;font-weight:700;padding:10px;border-radius:12px}
+.tag{position:absolute;right:2%;bottom:6%;background:var(--surface);color:var(--ink);padding:10px 14px;border-radius:14px;box-shadow:var(--shadow);font-size:13px;font-weight:500;max-width:170px;line-height:1.35}
+/* sections */
+section{padding:72px 0}
+.head{max-width:640px;margin-bottom:38px}
+.head h2{font-size:clamp(30px,4.4vw,48px);font-weight:800}
+.head p{color:var(--muted);margin:14px 0 0}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.shot{height:180px;position:relative;padding:18px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.shot::before{content:"";position:absolute;left:14px;top:12px;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.7);box-shadow:15px 0 rgba(255,255,255,.7),30px 0 rgba(255,255,255,.7)}
+.shot b{font:800 22px/1.1 "Bricolage Grotesque",sans-serif}
+.shot small{opacity:.9;font-size:13px}
+.s1{background:linear-gradient(135deg,#0e7c7b,#0b3d5c)}
+.s2{background:linear-gradient(135deg,#c2476a,#7a2150)}
+.s3{background:linear-gradient(135deg,#2b59c3,#1a2a6c)}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:20px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.status{align-self:flex-start;font-size:13px;font-weight:700;padding:4px 11px;border-radius:99px;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
+.status.concept{background:color-mix(in srgb,var(--sun) 28%,transparent);color:var(--ink)}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+.services div{padding:22px 0;border-top:1px solid var(--line)}
+.services h3{font-size:21px;margin-bottom:6px}
+.services p{margin:0;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{counter-increment:s;border-top:3px solid var(--accent);padding-top:16px}
+.step::before{content:counter(s);font:800 34px "Bricolage Grotesque",sans-serif;color:var(--accent)}
+.step h3{font-size:19px;margin:4px 0 6px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.plan.pick{border:2px solid var(--accent);box-shadow:var(--shadow)}
+.plan .price{font:800 38px "Bricolage Grotesque",sans-serif}
+.plan .price small{font:500 15px "DM Sans",sans-serif;color:var(--muted)}
+.plan ul{margin:0;padding:0 0 0 20px;color:var(--muted);display:grid;gap:7px;flex:1;font-size:15px}
+.note{color:var(--muted);font-size:14px;margin-top:18px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{display:grid;gap:14px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,textarea,select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 14px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.direct{display:grid;gap:14px;align-content:start}
+.direct a.row{display:block;padding:18px 20px;border:1px solid var(--line);background:var(--surface);border-radius:16px;text-decoration:none}
+.direct a.row b{display:block;font-size:18px}
+.direct a.row span{color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:860px){
+ .hero,.contact{grid-template-columns:1fr;gap:34px}
+ .work,.plans{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .services{grid-template-columns:1fr}
+ nav{display:none}
+ .stage{min-height:420px}
+}
+@media (prefers-reduced-motion:reduce){.phone{animation:none;transform:rotate(3deg)}html{scroll-behavior:auto}.btn:hover{transform:none}}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.tgl{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;cursor:pointer}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%)}
+.rotline{font:700 22px "Bricolage Grotesque",sans-serif;margin:-8px 0 26px;color:var(--accent)}
+#rot{transition:opacity .25s}
+.phone{animation:rise .9s cubic-bezier(.2,.8,.2,1) both,bob 6s ease-in-out 1s infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(3deg)}}
+.notif{position:absolute;left:0;top:10%;background:var(--surface);color:var(--ink);padding:11px 14px;border-radius:14px;box-shadow:var(--shadow);font-size:13px;display:flex;gap:10px;align-items:center;z-index:2;animation:pop .6s .9s both}
+.notif i{width:30px;height:30px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-style:normal;color:#053b1a;font-weight:800}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.95)}}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.about p{color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:9px 16px;border:1px solid var(--line);background:var(--surface);border-radius:99px;font-weight:500;font-size:15px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font:700 19px "Bricolage Grotesque",sans-serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--accent)}
+details[open] summary::after{content:"\2013"}
+details p{color:var(--muted);margin:10px 0 0;max-width:46em}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;background:#25d366;color:#053b1a;font-weight:700;padding:14px 20px;border-radius:99px;text-decoration:none;box-shadow:var(--shadow)}
+@media (max-width:860px){.about{grid-template-columns:1fr}.notif{left:-4px}}
+@media (prefers-reduced-motion:reduce){.phone,.notif{animation:none}.phone{transform:rotate(3deg)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="#top">Kotoju <span>Digital Studio</span></a>
+ <nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="https://wa.me/918639014584?text=Hi%2C%20I%20saw%20your%20website%20portfolio.%20I%20want%20a%20website%20for%20my%20business." target="_blank" rel="noopener">Chat on WhatsApp</a>
+<button class="tgl" id="tgl" type="button" aria-label="Switch light or dark theme">&#9680;</button>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+ <div>
+  <h1>Customers are searching. Make sure they find you.</h1>
+  <p class="lead">I build websites that turn Google searches into WhatsApp enquiries. Clear services, visible prices, and one tap to reach you, designed for the phone in your customer’s hand.</p>
+  <p class="rotline">Made for <b id="rot">salons</b></p>
+  <div class="cta">
+   <a class="btn" href="#contact">Get my free demo</a>
+   <a class="btn ghost" href="#work">See my work</a>
+  </div>
+  <div class="proof"><span><b>See a free demo</b> before you pay</span><span><b>Live link</b> in days</span><span><b>You own</b> your website</span></div>
+ </div>
+ <div class="stage" aria-hidden="true">
+  <div class="phone"><div class="screen">
+   <div class="top"><b>Lumière Beauty Salon</b>Hair, skin and bridal care<br><span class="pill">Book a visit</span></div>
+   <ul><li><span>Haircut</span><b>₹399</b></li><li><span>Facial</span><b>₹899</b></li><li><span>Bridal makeup</span><b>₹7,500</b></li><li><span>Hair spa</span><b>₹1,199</b></li></ul>
+   <div class="wa">Chat on WhatsApp</div>
+  </div></div>
+  <div class="notif"><i>&#10003;</i><span><b>New enquiry</b><br>Bridal makeup, Saturday</span></div>
+  <div class="tag">Concept demo: this is the kind of page your customers will see.</div>
+ </div>
+</div>
+
+<section><div class="wrap">
+ <div class="head"><h2>A website that works like your best salesperson</h2></div>
+ <div class="services">
+  <div><h3>Get found</h3><p>When someone nearby searches for your service, your business shows up with your location and hours.</p></div>
+  <div><h3>Get trusted</h3><p>A clean, fast site with real prices and photos tells customers you are a serious, reliable business.</p></div>
+  <div><h3>Get booked</h3><p>Enquiries arrive on your WhatsApp, so you reply from the phone you already use all day.</p></div>
+  <div><h3>Stay in control</h3><p>You own the site. Changes are quick, and nobody locks you into a monthly plan.</p></div>
+ </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <div class="head"><h2>Work I’ve built</h2><p>One live business website and two concept designs. Concepts are labelled, so you always know what is a real client and what is a sample.</p></div>
+ <div class="work">
+  <article class="card"><div class="shot s1"><b>Chandana Techno Services</b><small>Service business website</small></div>
+   <div class="body"><span class="status">Live business site</span><h3>Chandana Techno Services</h3><p>A real business website with services, contact details and a layout that works on phones.</p></div></article>
+  <article class="card"><div class="shot s2"><b>Lumière Beauty Salon</b><small>Services, prices, gallery, booking</small></div>
+   <div class="body"><span class="status concept">Concept design</span><h3>Beauty salon website</h3><p>Service menu with prices, photo gallery, and a booking enquiry sent straight to WhatsApp.</p><a class="btn ghost" href="demos/salon.html">View live demo</a></div></article>
+  <article class="card"><div class="shot s3"><b>Brightpath Coaching</b><small>Courses, faculty, admissions</small></div>
+   <div class="body"><span class="status concept">Concept design</span><h3>Coaching institute website</h3><p>Course list, faculty profiles, batch timings and an admission enquiry form for parents.</p><a class="btn ghost" href="demos/coaching.html">View live demo</a></div></article>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <div class="head"><h2>What you get</h2><p>Everything a local business needs to look trustworthy online, without extra complexity.</p></div>
+ <div class="services">
+  <div><h3>Business websites</h3><p>Home, services, about and contact pages that explain what you do in plain language.</p></div>
+  <div><h3>WhatsApp enquiries</h3><p>A button on every page, so customers can message you with one tap.</p></div>
+  <div><h3>Works on every phone</h3><p>Most of your customers will visit from a phone, so I design for the small screen first.</p></div>
+  <div><h3>Found on Google</h3><p>Page titles, descriptions and a Google Maps location, so people nearby can find you.</p></div>
+  <div><h3>Website redesign</h3><p>Already have a slow or outdated site? I rebuild it and keep your content.</p></div>
+  <div><h3>Student portfolios</h3><p>Personal portfolio websites for students and job seekers.</p></div>
+ </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+ <div class="head"><h2>How it works</h2><p>A simple process, with a demo before you pay anything.</p></div>
+ <div class="steps">
+  <div class="step"><h3>Talk</h3><p>Tell me about your business on WhatsApp or a short call.</p></div>
+  <div class="step"><h3>See a demo</h3><p>I make a sample page with your name and services.</p></div>
+  <div class="step"><h3>Build</h3><p>After you approve, I build the full site and make your changes.</p></div>
+  <div class="step"><h3>Go live</h3><p>Your site gets a public link. A custom domain can be added whenever you want.</p></div>
+ </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+ <div class="head"><h2>Simple pricing</h2><p>Launch prices for my first clients. The domain is separate and you own it.</p></div>
+ <div class="plans">
+  <div class="plan"><h3>Starter</h3><div class="price">₹4,999 <small>one-time</small></div><ul><li>One-page website</li><li>WhatsApp and call buttons</li><li>Mobile-friendly layout</li><li>Live public link</li></ul><a class="btn ghost" href="#contact">Choose Starter</a></div>
+  <div class="plan pick"><h3>Business</h3><div class="price">₹9,999 <small>one-time</small></div><ul><li>Up to 5 pages</li><li>Photo gallery and services list</li><li>Enquiry form and Google Maps</li><li>Basic Google search setup</li><li>2 rounds of changes</li></ul><a class="btn" href="#contact">Choose Business</a></div>
+  <div class="plan"><h3>Custom</h3><div class="price">Quote</div><ul><li>Online booking or catalogue</li><li>Redesign of an existing site</li><li>Anything beyond Business</li></ul><a class="btn ghost" href="#contact">Ask for a quote</a></div>
+ </div>
+ <p class="note">Custom domain: usually around ₹600 to ₹900 a year, paid directly by you when you are ready.</p>
+</div></section>
+
+<section id="about"><div class="wrap about">
+ <div><div class="head"><h2>Hi, I’m Sai Chandana</h2></div>
+  <p>I’m a computer science student in Hyderabad who builds websites and AI tools. I started this studio to help local businesses get online without paying agency prices.</p>
+  <p>I design every page for your customers first: clear services, visible prices, and one tap to reach you. I test each site on real phones before it goes live, and I stay available for changes after launch.</p></div>
+ <div><div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>Flask</span><span>Git and GitHub</span></div>
+  <p class="note">Also building AI projects: a multilingual voice chatbot and a lab-assistant app.</p></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+ <div class="head"><h2>Questions owners ask</h2></div>
+ <details><summary>Do I need to buy a domain first?</summary><p>No. You get a free public link first. When you want something like yourbusiness.in, you buy it directly and I connect it to your site.</p></details>
+ <details><summary>How long does it take?</summary><p>A Starter site usually takes a few days and a Business site about a week. It mostly depends on how quickly you send your photos and details.</p></details>
+ <details><summary>What do I need to send you?</summary><p>Your business name, services and prices, a few photos, your phone or WhatsApp number, and your address.</p></details>
+ <details><summary>Can I change things later?</summary><p>Yes. Business plans include 2 rounds of changes, and later updates are quoted simply before I start.</p></details>
+ <details><summary>Where will my site be hosted?</summary><p>On a free hosting service such as Vercel, which I set up for you. Small business sites usually cost nothing to host.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+ <div>
+  <div class="head"><h2>Let’s build your website</h2><p>Send a few details and I’ll reply with a free demo idea for your business.</p></div>
+  <form id="f">
+   <label>Your name<input name="n" required autocomplete="name"></label>
+   <label>Business type<select name="t"><option>Salon or beauty</option><option>Clinic or health</option><option>Coaching or school</option><option>Shop or store</option><option>Restaurant or cafe</option><option>Other</option></select></label>
+   <label>What do you need?<textarea name="m" placeholder="A website, a redesign, a WhatsApp booking button…"></textarea></label>
+   <button class="btn" type="submit">Send enquiry</button>
+  </form>
+ </div>
+ <div class="direct">
+  <a class="row" href="https://wa.me/918639014584?text=Hi%2C%20I%20want%20a%20website%20for%20my%20business." target="_blank" rel="noopener"><b>WhatsApp</b><span>Fastest way to reach me</span></a>
+  <a class="row" href="mailto:kotojusaichandana@gmail.com"><b>Email</b><span>kotojusaichandana@gmail.com</span></a>
+  <a class="row" href="https://github.com/builtbykotoju" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/builtbykotoju</span></a>
+  <p class="note">Based in Hyderabad. I work with businesses across the city and online.</p>
+ </div>
+</div></section>
+</main>
+
+<a class="fab" href="https://wa.me/918639014584?text=Hi%2C%20I%20want%20a%20website%20for%20my%20business." target="_blank" rel="noopener">WhatsApp me</a>
+<footer><div class="wrap"><span>© 2026 Kotoju Digital Studio, Hyderabad</span><span>Designed and built by Kotoju Sai Chandana</span></div></footer>
+
+<script>
+var words=['salons','clinics','coaching centres','shops','restaurants'],wi=0,rt=document.getElementById('rot');
+if(rt&&!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(function(){rt.style.opacity=0;setTimeout(function(){wi=(wi+1)%words.length;rt.textContent=words[wi];rt.style.opacity=1},250)},2200)}
+var root=document.documentElement;
+try{var sv=localStorage.getItem('th');if(sv)root.setAttribute('data-theme',sv)}catch(e){}
+document.getElementById('tgl').addEventListener('click',function(){
+ var cur=root.getAttribute('data-theme'),dark=cur?cur==='dark':matchMedia('(prefers-color-scheme: dark)').matches,n=dark?'light':'dark';
+ root.setAttribute('data-theme',n);try{localStorage.setItem('th',n)}catch(e){}
+});
+document.getElementById('f').addEventListener('submit',function(e){
+ e.preventDefault();
+ var d=new FormData(e.target);
+ var body='Name: '+d.get('n')+'\nBusiness type: '+d.get('t')+'\n\n'+d.get('m');
+ location.href='mailto:kotojusaichandana@gmail.com?subject='+encodeURIComponent('Website enquiry from '+d.get('n'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
